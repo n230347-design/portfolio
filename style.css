@@ -1,0 +1,49 @@
+/* Dark Mode */
+
+body.dark {
+    background-color: #181818;
+    color: white;
+}
+
+body.dark header {
+    background-color: #222;
+    border-color: #444;
+}
+
+body.dark nav a {
+    color: white;
+}
+
+body.dark section {
+    border-color: #444;
+}
+
+body.dark li,
+body.dark .project-card {
+    background-color: #252525;
+    border-color: #444;
+}
+
+body.dark th {
+    background-color: #333;
+}
+
+body.dark td {
+    border-color: #444;
+}
+
+body.dark input,
+body.dark textarea {
+    background-color: #252525;
+    color: white;
+}
+
+body.dark button {
+    background-color: #333;
+    color: white;
+    border-color: #555;
+}
+
+body.dark footer {
+    color: #ccc;
+}
